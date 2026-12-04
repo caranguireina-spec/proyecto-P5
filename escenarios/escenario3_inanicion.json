@@ -1,0 +1,19 @@
+{
+  "nombre": "Escenario 3 - Inanicion y aging",
+  "quantum": 2,
+  "costo_cambio_contexto": 0.0,
+  "apropiativo": true,
+  "aging": {
+    "activo": true,
+    "cada": 2,
+    "sube": 2
+  },
+  "procesos": [
+    {"pid": "L", "llegada": 0, "rafaga": 3, "prioridad": 5},
+    {"pid": "H1", "llegada": 0, "rafaga": 4, "prioridad": 1},
+    {"pid": "H2", "llegada": 3, "rafaga": 4, "prioridad": 1},
+    {"pid": "H3", "llegada": 6, "rafaga": 4, "prioridad": 1},
+    {"pid": "H4", "llegada": 9, "rafaga": 4, "prioridad": 1},
+    {"pid": "H5", "llegada": 12, "rafaga": 4, "prioridad": 1}
+  ]
+}
