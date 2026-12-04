@@ -1,0 +1,16 @@
+{
+  "nombre": "Escenario 4 - Desalojo apropiativo por prioridad",
+  "quantum": 2,
+  "costo_cambio_contexto": 0.0,
+  "apropiativo": true,
+  "aging": {
+    "activo": false,
+    "cada": 5,
+    "sube": 1
+  },
+  "procesos": [
+    {"pid": "P_BAJA", "llegada": 0, "rafaga": 6, "prioridad": 4},
+    {"pid": "P_ALTA", "llegada": 2, "rafaga": 3, "prioridad": 1},
+    {"pid": "P_MEDIA", "llegada": 4, "rafaga": 2, "prioridad": 2}
+  ]
+}
