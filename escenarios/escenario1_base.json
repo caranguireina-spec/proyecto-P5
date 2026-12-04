@@ -1,0 +1,16 @@
+{
+  "nombre": "Escenario 1 - Carga base y comparacion",
+  "quantum": 2,
+  "costo_cambio_contexto": 0.0,
+  "apropiativo": true,
+  "aging": {
+    "activo": false,
+    "cada": 5,
+    "sube": 1
+  },
+  "procesos": [
+    {"pid": "P1", "llegada": 0, "rafaga": 5, "prioridad": 3},
+    {"pid": "P2", "llegada": 0, "rafaga": 3, "prioridad": 1},
+    {"pid": "P3", "llegada": 0, "rafaga": 1, "prioridad": 2}
+  ]
+}
